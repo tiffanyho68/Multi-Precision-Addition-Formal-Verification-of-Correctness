@@ -40,7 +40,7 @@ rocq --version
 
 2. Activate the Rocq environment (if you use opam) and check the version:
 
-   eval $(opam env --switch=rocq-9)
+   eval $(opam env --switch=rocq-9) <br>
    rocq --version        # must print: The Rocq Prover, version 9.x
 
 3. Build everything (Picinae first, then the lifted file, then our proof):
