@@ -26,10 +26,10 @@ The single main theorem within the code file is add_nc_correct.
 
 If you use opam, activate a Rocq 9 environment (or create one):
 
-opam switch create rocq-9 ocaml-base-compiler.4.14.2   # skip if it exists
-eval $(opam env --switch=rocq-9)
-opam repo add rocq-released https://rocq-prover.org/opam/released
-opam install rocq-prover
+opam switch create rocq-9 ocaml-base-compiler.4.14.2   # skip if it exists <br>
+eval $(opam env --switch=rocq-9) <br>
+opam repo add rocq-released https://rocq-prover.org/opam/released <br>
+opam install rocq-prover <br>
 rocq --version 
 
 # 5. Building and testing
