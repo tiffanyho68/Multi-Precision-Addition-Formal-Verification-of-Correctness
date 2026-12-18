@@ -1,0 +1,32 @@
+-arg "-w -level-tolerance"
+-arg "-w -postfix-notation-not-level-1"
+-R . Picinae
+Picinae_core.v
+Picinae_theory.v
+Picinae_statics.v
+Picinae_auto.v
+Picinae_finterp.v
+Picinae_simplifier_base.v
+Picinae_simplifier_v1_1.v
+Picinae_ISA.v
+Picinae_i386.v
+Picinae_armv7.v
+Picinae_armv8.v
+Picinae_riscv.v
+Picinae_amd64.v
+Picinae_numbers.v
+libgmp_so_10_5_0___gmpn_add_nc_amd64.v
+add_nc_proof.v
+
+# Examples/arm7_memset.v
+# Examples/arm7_memset_proof.v
+# Examples/arm7_strlen.v
+# Examples/arm7_strlen_proof.v
+# Examples/arm8_strcasecmp.v
+# Examples/arm8_strcasecmp_proof.v
+# Examples/i386_strcmp.v
+# Examples/i386_strcmp_proof.v
+# Examples/i386_strlen.v
+# Examples/i386_strlen_proof.v
+# Examples/i386_wcsspn.v
+# Examples/i386_wcsspn_proof.v
