@@ -1831,7 +1831,7 @@ Proof.
   assert (Hn64 : 8 * n <= 2 ^ 64) by (clear - NMAX; lia).
   apply prove_invs.
 
-  - (* Goal 1: ENTRY = stretches E1 and E2.   OWNER: <you>
+  - (* Goal 1: ENTRY = stretches E1 and E2.   
        Code from 0x1284e0:
          MOV EAX,ECX ; SHR RCX,2 ; AND EAX,3 ; BT R8,0 ; JRCXZ 0x128517
          if RCX <> 0:  MOV R8,[RSI] ; MOV R9,[RSI+8] ; DEC RCX ; JMP 0x128594
@@ -1924,7 +1924,7 @@ Proof.
     destruct_inv 64 PRE.
 
     (* ================= TAILS 0x128517 =================
-       >>> T1, T2, T3 GO HERE <<<   OWNERS: T1 Sudeepthi, T2 Miranda, T3 Lincoln
+       >>> T1, T2, T3 GO HERE <<<   
        Start of the arm:
          try cbv zeta in PRE.
          destruct PRE as (FR1 & Hr & RAXr & RSIc
